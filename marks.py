@@ -1,4 +1,3 @@
-
 name = input("Your name: ")
 marks = []
 for i in range(1, 6):
